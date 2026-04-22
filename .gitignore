@@ -1,0 +1,47 @@
+# Personal notes — local only
+BACKLOG.md
+
+# Original homework files kept locally for reference only
+hw1/
+hw2/
+hw3/
+hw4/
+hw5/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output / plots
+*.png
+*.pdf
